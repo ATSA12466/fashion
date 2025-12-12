@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* global reset + luxury website tweaks */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #fff;
+  color: #111;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Gold brand color */
+:root {
+  --brand-gold: #d4af37;
+}
+
+/* Fade overlay used in hero video */
+.hero-fade {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.75));
+}
+
+/* Hide video on mobile */
+@media (max-width: 768px) {
+  .video-hidden-mobile {
+    display: none;
+  }
+}
